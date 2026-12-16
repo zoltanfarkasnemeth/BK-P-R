@@ -3,133 +3,133 @@
     "id": "P031",
     "nev": "Újpest P+R parkoló",
     "kapacitas_osszes": 99,
-    "szabad_helyek": 64,
-    "foglalt_helyek": 35,
+    "szabad_helyek": 94,
+    "foglalt_helyek": 5,
     "latitude": 47.558212,
     "longitude": 19.07823,
-    "meres_ideje": "2026-12-16T17:26:45+01:00",
-    "lekerdezes_ideje": "2026-12-16T16:33:32"
+    "meres_ideje": "2026-12-17T00:06:48+01:00",
+    "lekerdezes_ideje": "2026-12-16T23:12:45"
   },
   {
     "id": "P051",
     "nev": "Kőbánya-Kispest P+R parkoló",
     "kapacitas_osszes": 206,
-    "szabad_helyek": 70,
-    "foglalt_helyek": 136,
+    "szabad_helyek": 196,
+    "foglalt_helyek": 10,
     "latitude": 47.46426,
     "longitude": 19.145142,
-    "meres_ideje": "2026-12-16T17:26:45+01:00",
-    "lekerdezes_ideje": "2026-12-16T16:33:32"
+    "meres_ideje": "2026-12-17T00:06:48+01:00",
+    "lekerdezes_ideje": "2026-12-16T23:12:45"
   },
   {
     "id": "P061",
     "nev": "KÖKI Terminál P+R parkolóház",
     "kapacitas_osszes": 330,
-    "szabad_helyek": 113,
-    "foglalt_helyek": 217,
+    "szabad_helyek": 280,
+    "foglalt_helyek": 50,
     "latitude": 47.46332,
     "longitude": 19.146208,
-    "meres_ideje": "2026-12-16T17:26:45+01:00",
-    "lekerdezes_ideje": "2026-12-16T16:33:32"
+    "meres_ideje": "2026-12-17T00:06:48+01:00",
+    "lekerdezes_ideje": "2026-12-16T23:12:45"
   },
   {
     "id": "P071",
     "nev": "Rákóczi tér mélygarázs",
     "kapacitas_osszes": 98,
-    "szabad_helyek": 34,
-    "foglalt_helyek": 64,
+    "szabad_helyek": 37,
+    "foglalt_helyek": 61,
     "latitude": 47.493107,
     "longitude": 19.071945,
-    "meres_ideje": "2026-12-16T18:24:58+01:00",
-    "lekerdezes_ideje": "2026-12-16T16:33:32"
+    "meres_ideje": "2026-12-17T01:04:58+01:00",
+    "lekerdezes_ideje": "2026-12-16T23:12:45"
   },
   {
     "id": "P101",
     "nev": "Etele P1 P+R parkoló",
     "kapacitas_osszes": 247,
-    "szabad_helyek": 36,
-    "foglalt_helyek": 211,
+    "szabad_helyek": 212,
+    "foglalt_helyek": 35,
     "latitude": 47.46328,
     "longitude": 19.023825,
-    "meres_ideje": "2026-12-16T17:26:45+01:00",
-    "lekerdezes_ideje": "2026-12-16T16:33:32"
+    "meres_ideje": "2026-12-17T00:06:48+01:00",
+    "lekerdezes_ideje": "2026-12-16T23:12:45"
   },
   {
     "id": "P111",
     "nev": "Etele P2 P+R parkoló",
     "kapacitas_osszes": 221,
-    "szabad_helyek": 60,
-    "foglalt_helyek": 161,
+    "szabad_helyek": 205,
+    "foglalt_helyek": 16,
     "latitude": 47.462627,
     "longitude": 19.022522,
-    "meres_ideje": "2026-12-16T17:26:45+01:00",
-    "lekerdezes_ideje": "2026-12-16T16:33:32"
+    "meres_ideje": "2026-12-17T00:06:48+01:00",
+    "lekerdezes_ideje": "2026-12-16T23:12:45"
   },
   {
     "id": "P121",
     "nev": "Őrmező P1 P+R parkoló",
     "kapacitas_osszes": 485,
-    "szabad_helyek": 149,
-    "foglalt_helyek": 336,
+    "szabad_helyek": 433,
+    "foglalt_helyek": 52,
     "latitude": 47.463947,
     "longitude": 19.017702,
-    "meres_ideje": "2026-12-16T17:26:45+01:00",
-    "lekerdezes_ideje": "2026-12-16T16:33:32"
+    "meres_ideje": "2026-12-17T00:06:48+01:00",
+    "lekerdezes_ideje": "2026-12-16T23:12:45"
   },
   {
     "id": "P131",
     "nev": "Őrmező P2 P+R parkoló",
     "kapacitas_osszes": 500,
-    "szabad_helyek": 101,
-    "foglalt_helyek": 399,
+    "szabad_helyek": 452,
+    "foglalt_helyek": 48,
     "latitude": 47.46288,
     "longitude": 19.01936,
-    "meres_ideje": "2026-12-16T17:26:45+01:00",
-    "lekerdezes_ideje": "2026-12-16T16:33:32"
+    "meres_ideje": "2026-12-17T00:06:48+01:00",
+    "lekerdezes_ideje": "2026-12-16T23:12:45"
   },
   {
     "id": "P141",
     "nev": "Pillangó utca (Albertirsai út)",
     "kapacitas_osszes": 76,
-    "szabad_helyek": 44,
-    "foglalt_helyek": 32,
+    "szabad_helyek": 70,
+    "foglalt_helyek": 6,
     "latitude": 47.5009,
     "longitude": 19.117083,
-    "meres_ideje": "2026-12-16T17:26:45+01:00",
-    "lekerdezes_ideje": "2026-12-16T16:33:32"
+    "meres_ideje": "2026-12-17T00:06:48+01:00",
+    "lekerdezes_ideje": "2026-12-16T23:12:45"
   },
   {
     "id": "P151",
     "nev": "Pillangó utca (Metró bejárat)",
     "kapacitas_osszes": 45,
-    "szabad_helyek": 8,
-    "foglalt_helyek": 37,
+    "szabad_helyek": 34,
+    "foglalt_helyek": 11,
     "latitude": 47.50098,
     "longitude": 19.117624,
-    "meres_ideje": "2026-12-16T17:26:45+01:00",
-    "lekerdezes_ideje": "2026-12-16T16:33:32"
+    "meres_ideje": "2026-12-17T00:06:48+01:00",
+    "lekerdezes_ideje": "2026-12-16T23:12:45"
   },
   {
     "id": "P171",
     "nev": "Margitsziget északi fizető parkoló",
     "kapacitas_osszes": 278,
-    "szabad_helyek": 194,
-    "foglalt_helyek": 84,
+    "szabad_helyek": 232,
+    "foglalt_helyek": 46,
     "latitude": 47.534935,
     "longitude": 19.053337,
-    "meres_ideje": "2026-12-16T17:27:16+01:00",
-    "lekerdezes_ideje": "2026-12-16T16:33:32"
+    "meres_ideje": "2026-12-17T00:07:16+01:00",
+    "lekerdezes_ideje": "2026-12-16T23:12:45"
   },
   {
     "id": "P191",
     "nev": "Örs vezér tere",
     "kapacitas_osszes": 265,
-    "szabad_helyek": 34,
-    "foglalt_helyek": 231,
+    "szabad_helyek": 237,
+    "foglalt_helyek": 28,
     "latitude": 47.50191,
     "longitude": 19.135065,
-    "meres_ideje": "2026-12-16T17:26:45+01:00",
-    "lekerdezes_ideje": "2026-12-16T16:33:32"
+    "meres_ideje": "2026-12-17T00:06:48+01:00",
+    "lekerdezes_ideje": "2026-12-16T23:12:45"
   },
   {
     "id": "P201",
@@ -139,40 +139,40 @@
     "foglalt_helyek": 80,
     "latitude": 47.54156,
     "longitude": 18.965647,
-    "meres_ideje": "2026-12-16T17:26:44+01:00",
-    "lekerdezes_ideje": "2026-12-16T16:33:32"
+    "meres_ideje": "2026-12-17T00:06:44+01:00",
+    "lekerdezes_ideje": "2026-12-16T23:12:45"
   },
   {
     "id": "P211",
     "nev": "Csepel P+R",
     "kapacitas_osszes": 104,
-    "szabad_helyek": 5,
-    "foglalt_helyek": 99,
+    "szabad_helyek": 8,
+    "foglalt_helyek": 96,
     "latitude": 47.421543,
     "longitude": 19.067772,
-    "meres_ideje": "2026-12-16T17:23:38+01:00",
-    "lekerdezes_ideje": "2026-12-16T16:33:32"
+    "meres_ideje": "2026-12-17T00:03:20+01:00",
+    "lekerdezes_ideje": "2026-12-16T23:12:45"
   },
   {
     "id": "P221",
     "nev": "Cinkota P+R parkoló (Ostoros út)",
     "kapacitas_osszes": 165,
-    "szabad_helyek": 83,
-    "foglalt_helyek": 82,
+    "szabad_helyek": 98,
+    "foglalt_helyek": 67,
     "latitude": 47.520844,
     "longitude": 19.219007,
-    "meres_ideje": "2026-12-16T17:24:01+01:00",
-    "lekerdezes_ideje": "2026-12-16T16:33:32"
+    "meres_ideje": "2026-12-17T00:02:47+01:00",
+    "lekerdezes_ideje": "2026-12-16T23:12:45"
   },
   {
     "id": "P251",
     "nev": "Múzeum Mélygarázs",
     "kapacitas_osszes": 710,
-    "szabad_helyek": 395,
-    "foglalt_helyek": 315,
+    "szabad_helyek": 476,
+    "foglalt_helyek": 234,
     "latitude": 47.509594,
     "longitude": 19.083073,
-    "meres_ideje": "2026-12-16T17:25:54+01:00",
-    "lekerdezes_ideje": "2026-12-16T16:33:32"
+    "meres_ideje": "2026-12-17T00:05:55+01:00",
+    "lekerdezes_ideje": "2026-12-16T23:12:45"
   }
 ]
