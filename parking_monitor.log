@@ -46235,3 +46235,23 @@
 2026-12-18 19:52:48,008  INFO      Változás – Cinkota P+R parkoló (Ostoros út) [P221]: +6 (volt: 81, most: 87)
 2026-12-18 19:52:48,229  INFO      Változás – Múzeum Mélygarázs [P251]: -18 (volt: 414, most: 396)
 2026-12-18 19:52:50,585  INFO      Excel frissítve: parking_log.xlsx (30777 sor)
+2026-12-18 23:10:18,551  INFO      NAP Hub P+R parkoló monitor indul. [EGYSZERI MÓD]
+2026-12-18 23:10:18,552  INFO      Statikus feed : https://napphub.kozut.hu/hub-web//datex2/2_3/a0db40f1-6bc2-4059-853a-64eb91a45e9c/getDatex2Data
+2026-12-18 23:10:18,552  INFO      Dinamikus feed: https://napphub.kozut.hu/hub-web//datex2/2_3/7b21743f-fd9f-43d1-9b5e-77e3eb714c06/getDatex2Data
+2026-12-18 23:10:18,552  INFO      === Lekérdezés indul ===
+2026-12-18 23:10:27,984  INFO      Statikus adatok: 16 parkoló beolvasva.
+2026-12-18 23:10:31,337  INFO      Dinamikus adatok: 16 parkoló beolvasva.
+2026-12-18 23:10:31,338  INFO      JSON mentve: parking_data.json (16 rekord)
+2026-12-18 23:10:35,655  INFO      Változás – Kőbánya-Kispest P+R parkoló [P051]: +79 (volt: 105, most: 184)
+2026-12-18 23:10:35,964  INFO      Változás – KÖKI Terminál P+R parkolóház [P061]: +29 (volt: 249, most: 278)
+2026-12-18 23:10:36,274  INFO      Változás – Rákóczi tér mélygarázs [P071]: +7 (volt: 26, most: 33)
+2026-12-18 23:10:36,578  INFO      Változás – Etele P1 P+R parkoló [P101]: +106 (volt: 100, most: 206)
+2026-12-18 23:10:36,885  INFO      Változás – Etele P2 P+R parkoló [P111]: +49 (volt: 135, most: 184)
+2026-12-18 23:10:37,207  INFO      Változás – Őrmező P1 P+R parkoló [P121]: +113 (volt: 281, most: 394)
+2026-12-18 23:10:37,512  INFO      Változás – Őrmező P2 P+R parkoló [P131]: +171 (volt: 248, most: 419)
+2026-12-18 23:10:37,823  INFO      Változás – Pillangó utca (Albertirsai út) [P141]: +17 (volt: 54, most: 71)
+2026-12-18 23:10:38,134  INFO      Változás – Pillangó utca (Metró bejárat) [P151]: +22 (volt: 14, most: 36)
+2026-12-18 23:10:38,443  INFO      Változás – Margitsziget északi fizető parkoló [P171]: +15 (volt: 248, most: 263)
+2026-12-18 23:10:38,756  INFO      Változás – Örs vezér tere [P191]: +89 (volt: 140, most: 229)
+2026-12-18 23:10:40,002  INFO      Változás – Múzeum Mélygarázs [P251]: +77 (volt: 396, most: 473)
+2026-12-18 23:10:44,212  INFO      Excel frissítve: parking_log.xlsx (30793 sor)
