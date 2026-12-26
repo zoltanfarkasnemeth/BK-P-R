@@ -7,8 +7,8 @@
     "foglalt_helyek": 1,
     "latitude": 47.558212,
     "longitude": 19.07823,
-    "meres_ideje": "2026-12-26T00:05:21+01:00",
-    "lekerdezes_ideje": "2026-12-25T23:15:19"
+    "meres_ideje": "2026-12-26T03:49:23+01:00",
+    "lekerdezes_ideje": "2026-12-26T03:01:10"
   },
   {
     "id": "P051",
@@ -18,8 +18,8 @@
     "foglalt_helyek": 10,
     "latitude": 47.46426,
     "longitude": 19.145142,
-    "meres_ideje": "2026-12-26T00:05:21+01:00",
-    "lekerdezes_ideje": "2026-12-25T23:15:19"
+    "meres_ideje": "2026-12-26T03:49:23+01:00",
+    "lekerdezes_ideje": "2026-12-26T03:01:10"
   },
   {
     "id": "P061",
@@ -29,8 +29,8 @@
     "foglalt_helyek": 41,
     "latitude": 47.46332,
     "longitude": 19.146208,
-    "meres_ideje": "2026-12-26T00:05:21+01:00",
-    "lekerdezes_ideje": "2026-12-25T23:15:19"
+    "meres_ideje": "2026-12-26T03:49:23+01:00",
+    "lekerdezes_ideje": "2026-12-26T03:01:10"
   },
   {
     "id": "P071",
@@ -40,8 +40,8 @@
     "foglalt_helyek": 47,
     "latitude": 47.493107,
     "longitude": 19.071945,
-    "meres_ideje": "2026-12-26T01:04:58+01:00",
-    "lekerdezes_ideje": "2026-12-25T23:15:19"
+    "meres_ideje": "2026-12-26T04:49:58+01:00",
+    "lekerdezes_ideje": "2026-12-26T03:01:10"
   },
   {
     "id": "P101",
@@ -51,19 +51,19 @@
     "foglalt_helyek": 13,
     "latitude": null,
     "longitude": null,
-    "meres_ideje": "2026-12-26T00:05:21+01:00",
-    "lekerdezes_ideje": "2026-12-25T23:15:19"
+    "meres_ideje": "2026-12-26T03:49:23+01:00",
+    "lekerdezes_ideje": "2026-12-26T03:01:10"
   },
   {
     "id": "P111",
     "nev": "Etele P2 P+R parkoló",
     "kapacitas_osszes": 221,
-    "szabad_helyek": 213,
-    "foglalt_helyek": 8,
+    "szabad_helyek": 214,
+    "foglalt_helyek": 7,
     "latitude": 47.462627,
     "longitude": 19.022522,
-    "meres_ideje": "2026-12-26T00:05:21+01:00",
-    "lekerdezes_ideje": "2026-12-25T23:15:19"
+    "meres_ideje": "2026-12-26T03:49:23+01:00",
+    "lekerdezes_ideje": "2026-12-26T03:01:10"
   },
   {
     "id": "P121",
@@ -73,8 +73,8 @@
     "foglalt_helyek": 44,
     "latitude": 47.463947,
     "longitude": 19.017702,
-    "meres_ideje": "2026-12-26T00:05:21+01:00",
-    "lekerdezes_ideje": "2026-12-25T23:15:19"
+    "meres_ideje": "2026-12-26T03:49:23+01:00",
+    "lekerdezes_ideje": "2026-12-26T03:01:10"
   },
   {
     "id": "P131",
@@ -84,8 +84,8 @@
     "foglalt_helyek": 26,
     "latitude": 47.46288,
     "longitude": 19.01936,
-    "meres_ideje": "2026-12-26T00:05:21+01:00",
-    "lekerdezes_ideje": "2026-12-25T23:15:19"
+    "meres_ideje": "2026-12-26T03:49:23+01:00",
+    "lekerdezes_ideje": "2026-12-26T03:01:10"
   },
   {
     "id": "P141",
@@ -95,8 +95,8 @@
     "foglalt_helyek": null,
     "latitude": 47.5009,
     "longitude": 19.117083,
-    "meres_ideje": "2026-12-26T00:05:21+01:00",
-    "lekerdezes_ideje": "2026-12-25T23:15:19"
+    "meres_ideje": "2026-12-26T03:49:23+01:00",
+    "lekerdezes_ideje": "2026-12-26T03:01:10"
   },
   {
     "id": "P151",
@@ -106,19 +106,19 @@
     "foglalt_helyek": 5,
     "latitude": 47.50098,
     "longitude": 19.117624,
-    "meres_ideje": "2026-12-26T00:05:21+01:00",
-    "lekerdezes_ideje": "2026-12-25T23:15:19"
+    "meres_ideje": "2026-12-26T03:49:23+01:00",
+    "lekerdezes_ideje": "2026-12-26T03:01:10"
   },
   {
     "id": "P171",
     "nev": "Margitsziget északi fizető parkoló",
     "kapacitas_osszes": 278,
-    "szabad_helyek": null,
-    "foglalt_helyek": null,
+    "szabad_helyek": 268,
+    "foglalt_helyek": 10,
     "latitude": 47.534935,
     "longitude": 19.053337,
-    "meres_ideje": "2026-12-25T23:59:49+01:00",
-    "lekerdezes_ideje": "2026-12-25T23:15:19"
+    "meres_ideje": "2026-12-26T03:50:57+01:00",
+    "lekerdezes_ideje": "2026-12-26T03:01:10"
   },
   {
     "id": "P191",
@@ -128,19 +128,19 @@
     "foglalt_helyek": 9,
     "latitude": 47.50191,
     "longitude": 19.135065,
-    "meres_ideje": "2026-12-26T00:05:21+01:00",
-    "lekerdezes_ideje": "2026-12-25T23:15:19"
+    "meres_ideje": "2026-12-26T03:49:23+01:00",
+    "lekerdezes_ideje": "2026-12-26T03:01:10"
   },
   {
     "id": "P201",
     "nev": "Hűvösvölgy P2",
     "kapacitas_osszes": 80,
-    "szabad_helyek": 29,
-    "foglalt_helyek": 51,
+    "szabad_helyek": 31,
+    "foglalt_helyek": 49,
     "latitude": 47.54156,
     "longitude": 18.965647,
-    "meres_ideje": "2026-12-26T00:06:34+01:00",
-    "lekerdezes_ideje": "2026-12-25T23:15:19"
+    "meres_ideje": "2026-12-26T03:50:34+01:00",
+    "lekerdezes_ideje": "2026-12-26T03:01:10"
   },
   {
     "id": "P211",
@@ -150,8 +150,8 @@
     "foglalt_helyek": 104,
     "latitude": 47.421543,
     "longitude": 19.067772,
-    "meres_ideje": "2026-12-26T00:05:07+01:00",
-    "lekerdezes_ideje": "2026-12-25T23:15:19"
+    "meres_ideje": "2026-12-26T03:51:19+01:00",
+    "lekerdezes_ideje": "2026-12-26T03:01:10"
   },
   {
     "id": "P221",
@@ -161,18 +161,18 @@
     "foglalt_helyek": 57,
     "latitude": 47.520844,
     "longitude": 19.219007,
-    "meres_ideje": "2026-12-26T00:01:30+01:00",
-    "lekerdezes_ideje": "2026-12-25T23:15:19"
+    "meres_ideje": "2026-12-26T03:43:57+01:00",
+    "lekerdezes_ideje": "2026-12-26T03:01:10"
   },
   {
     "id": "P251",
     "nev": "Múzeum Mélygarázs",
     "kapacitas_osszes": 710,
-    "szabad_helyek": 551,
-    "foglalt_helyek": 159,
+    "szabad_helyek": 549,
+    "foglalt_helyek": 161,
     "latitude": 47.509594,
     "longitude": 19.083073,
-    "meres_ideje": "2026-12-26T00:01:21+01:00",
-    "lekerdezes_ideje": "2026-12-25T23:15:19"
+    "meres_ideje": "2026-12-26T03:46:22+01:00",
+    "lekerdezes_ideje": "2026-12-26T03:01:10"
   }
 ]
