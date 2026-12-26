@@ -46889,3 +46889,12 @@
 2026-12-26 09:32:45,163  INFO      Dinamikus adatok: 16 parkoló beolvasva.
 2026-12-26 09:32:45,164  INFO      JSON mentve: parking_data.json (16 rekord)
 2026-12-26 09:32:56,194  INFO      Excel frissítve: parking_log.xlsx (31289 sor)
+2026-12-26 15:50:27,054  INFO      NAP Hub P+R parkoló monitor indul. [EGYSZERI MÓD]
+2026-12-26 15:50:27,054  INFO      Statikus feed : https://napphub.kozut.hu/hub-web//datex2/2_3/a0db40f1-6bc2-4059-853a-64eb91a45e9c/getDatex2Data
+2026-12-26 15:50:27,054  INFO      Dinamikus feed: https://napphub.kozut.hu/hub-web//datex2/2_3/7b21743f-fd9f-43d1-9b5e-77e3eb714c06/getDatex2Data
+2026-12-26 15:50:27,054  INFO      === Lekérdezés indul ===
+2026-12-26 15:50:29,178  INFO      Statikus adatok: 15 parkoló beolvasva.
+2026-12-26 15:50:29,734  INFO      Dinamikus adatok: 16 parkoló beolvasva.
+2026-12-26 15:50:29,734  INFO      JSON mentve: parking_data.json (16 rekord)
+2026-12-26 15:50:32,489  INFO      Változás – Kőbánya-Kispest P+R parkoló [P051]: -1 (volt: 196, most: 195)
+2026-12-26 15:50:37,511  INFO      Excel frissítve: parking_log.xlsx (31305 sor)
