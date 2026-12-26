@@ -46907,3 +46907,12 @@
 2026-12-26 19:45:51,876  INFO      Dinamikus adatok: 1 parkoló beolvasva.
 2026-12-26 19:45:51,877  INFO      JSON mentve: parking_data.json (1 rekord)
 2026-12-26 19:45:59,997  INFO      Excel frissítve: parking_log.xlsx (31306 sor)
+2026-12-26 23:01:17,092  INFO      NAP Hub P+R parkoló monitor indul. [EGYSZERI MÓD]
+2026-12-26 23:01:17,093  INFO      Statikus feed : https://napphub.kozut.hu/hub-web//datex2/2_3/a0db40f1-6bc2-4059-853a-64eb91a45e9c/getDatex2Data
+2026-12-26 23:01:17,093  INFO      Dinamikus feed: https://napphub.kozut.hu/hub-web//datex2/2_3/7b21743f-fd9f-43d1-9b5e-77e3eb714c06/getDatex2Data
+2026-12-26 23:01:17,093  INFO      === Lekérdezés indul ===
+2026-12-26 23:01:27,596  INFO      Statikus adatok: 15 parkoló beolvasva.
+2026-12-26 23:01:37,988  INFO      Dinamikus adatok: 16 parkoló beolvasva.
+2026-12-26 23:01:37,989  INFO      JSON mentve: parking_data.json (16 rekord)
+2026-12-26 23:01:43,032  INFO      Változás – Hűvösvölgy P2 [P201]: -4 (volt: 31, most: 27)
+2026-12-26 23:01:46,072  INFO      Excel frissítve: parking_log.xlsx (31322 sor)
