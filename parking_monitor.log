@@ -46933,3 +46933,12 @@
 2026-12-27 02:21:55,069  INFO      Változás – Cinkota P+R parkoló (Ostoros út) [P221]: +2 (volt: 108, most: 110)
 2026-12-27 02:21:55,339  INFO      Változás – Múzeum Mélygarázs [P251]: -33 (volt: 549, most: 516)
 2026-12-27 02:21:58,868  INFO      Excel frissítve: parking_log.xlsx (31338 sor)
+2026-12-27 08:59:28,694  INFO      NAP Hub P+R parkoló monitor indul. [EGYSZERI MÓD]
+2026-12-27 08:59:28,694  INFO      Statikus feed : https://napphub.kozut.hu/hub-web//datex2/2_3/a0db40f1-6bc2-4059-853a-64eb91a45e9c/getDatex2Data
+2026-12-27 08:59:28,694  INFO      Dinamikus feed: https://napphub.kozut.hu/hub-web//datex2/2_3/7b21743f-fd9f-43d1-9b5e-77e3eb714c06/getDatex2Data
+2026-12-27 08:59:28,694  INFO      === Lekérdezés indul ===
+2026-12-27 08:59:40,382  INFO      Statikus adatok: 15 parkoló beolvasva.
+2026-12-27 08:59:43,304  INFO      Dinamikus adatok: 16 parkoló beolvasva.
+2026-12-27 08:59:43,304  INFO      JSON mentve: parking_data.json (16 rekord)
+2026-12-27 08:59:47,601  INFO      Változás – Margitsziget északi fizető parkoló [P171]: +1 (volt: 250, most: 251)
+2026-12-27 08:59:50,986  INFO      Excel frissítve: parking_log.xlsx (31354 sor)

@@ -7,8 +7,8 @@
     "foglalt_helyek": 2,
     "latitude": 47.558212,
     "longitude": 19.07823,
-    "meres_ideje": "2026-12-27T02:54:32+01:00",
-    "lekerdezes_ideje": "2026-12-27T02:21:47"
+    "meres_ideje": "2026-12-27T03:09:32+01:00",
+    "lekerdezes_ideje": "2026-12-27T08:59:43"
   },
   {
     "id": "P051",
@@ -18,8 +18,8 @@
     "foglalt_helyek": 11,
     "latitude": 47.46426,
     "longitude": 19.145142,
-    "meres_ideje": "2026-12-27T02:54:32+01:00",
-    "lekerdezes_ideje": "2026-12-27T02:21:47"
+    "meres_ideje": "2026-12-27T03:09:32+01:00",
+    "lekerdezes_ideje": "2026-12-27T08:59:43"
   },
   {
     "id": "P061",
@@ -29,8 +29,8 @@
     "foglalt_helyek": 43,
     "latitude": 47.46332,
     "longitude": 19.146208,
-    "meres_ideje": "2026-12-27T02:54:32+01:00",
-    "lekerdezes_ideje": "2026-12-27T02:21:47"
+    "meres_ideje": "2026-12-27T03:09:32+01:00",
+    "lekerdezes_ideje": "2026-12-27T08:59:43"
   },
   {
     "id": "P071",
@@ -40,8 +40,8 @@
     "foglalt_helyek": 45,
     "latitude": 47.493107,
     "longitude": 19.071945,
-    "meres_ideje": "2026-12-27T03:54:58+01:00",
-    "lekerdezes_ideje": "2026-12-27T02:21:47"
+    "meres_ideje": "2026-12-27T04:09:58+01:00",
+    "lekerdezes_ideje": "2026-12-27T08:59:43"
   },
   {
     "id": "P101",
@@ -51,8 +51,8 @@
     "foglalt_helyek": 18,
     "latitude": null,
     "longitude": null,
-    "meres_ideje": "2026-12-27T02:54:32+01:00",
-    "lekerdezes_ideje": "2026-12-27T02:21:47"
+    "meres_ideje": "2026-12-27T03:09:32+01:00",
+    "lekerdezes_ideje": "2026-12-27T08:59:43"
   },
   {
     "id": "P111",
@@ -62,8 +62,8 @@
     "foglalt_helyek": 11,
     "latitude": 47.462627,
     "longitude": 19.022522,
-    "meres_ideje": "2026-12-27T02:54:32+01:00",
-    "lekerdezes_ideje": "2026-12-27T02:21:47"
+    "meres_ideje": "2026-12-27T03:09:32+01:00",
+    "lekerdezes_ideje": "2026-12-27T08:59:43"
   },
   {
     "id": "P121",
@@ -73,8 +73,8 @@
     "foglalt_helyek": 44,
     "latitude": 47.463947,
     "longitude": 19.017702,
-    "meres_ideje": "2026-12-27T02:54:32+01:00",
-    "lekerdezes_ideje": "2026-12-27T02:21:47"
+    "meres_ideje": "2026-12-27T03:09:32+01:00",
+    "lekerdezes_ideje": "2026-12-27T08:59:43"
   },
   {
     "id": "P131",
@@ -84,8 +84,8 @@
     "foglalt_helyek": 34,
     "latitude": 47.46288,
     "longitude": 19.01936,
-    "meres_ideje": "2026-12-27T02:54:32+01:00",
-    "lekerdezes_ideje": "2026-12-27T02:21:47"
+    "meres_ideje": "2026-12-27T03:09:32+01:00",
+    "lekerdezes_ideje": "2026-12-27T08:59:43"
   },
   {
     "id": "P141",
@@ -95,8 +95,8 @@
     "foglalt_helyek": 1,
     "latitude": 47.5009,
     "longitude": 19.117083,
-    "meres_ideje": "2026-12-27T02:54:32+01:00",
-    "lekerdezes_ideje": "2026-12-27T02:21:47"
+    "meres_ideje": "2026-12-27T03:09:32+01:00",
+    "lekerdezes_ideje": "2026-12-27T08:59:43"
   },
   {
     "id": "P151",
@@ -106,19 +106,19 @@
     "foglalt_helyek": 5,
     "latitude": 47.50098,
     "longitude": 19.117624,
-    "meres_ideje": "2026-12-27T02:54:32+01:00",
-    "lekerdezes_ideje": "2026-12-27T02:21:47"
+    "meres_ideje": "2026-12-27T03:09:32+01:00",
+    "lekerdezes_ideje": "2026-12-27T08:59:43"
   },
   {
     "id": "P171",
     "nev": "Margitsziget északi fizető parkoló",
     "kapacitas_osszes": 278,
-    "szabad_helyek": 250,
-    "foglalt_helyek": 28,
+    "szabad_helyek": 251,
+    "foglalt_helyek": 27,
     "latitude": 47.534935,
     "longitude": 19.053337,
-    "meres_ideje": "2026-12-27T02:55:43+01:00",
-    "lekerdezes_ideje": "2026-12-27T02:21:47"
+    "meres_ideje": "2026-12-27T03:01:45+01:00",
+    "lekerdezes_ideje": "2026-12-27T08:59:43"
   },
   {
     "id": "P191",
@@ -128,8 +128,8 @@
     "foglalt_helyek": 11,
     "latitude": 47.50191,
     "longitude": 19.135065,
-    "meres_ideje": "2026-12-27T02:54:32+01:00",
-    "lekerdezes_ideje": "2026-12-27T02:21:47"
+    "meres_ideje": "2026-12-27T03:09:32+01:00",
+    "lekerdezes_ideje": "2026-12-27T08:59:43"
   },
   {
     "id": "P201",
@@ -139,8 +139,8 @@
     "foglalt_helyek": 53,
     "latitude": 47.54156,
     "longitude": 18.965647,
-    "meres_ideje": "2026-12-27T02:56:34+01:00",
-    "lekerdezes_ideje": "2026-12-27T02:21:47"
+    "meres_ideje": "2026-12-27T03:09:34+01:00",
+    "lekerdezes_ideje": "2026-12-27T08:59:43"
   },
   {
     "id": "P211",
@@ -150,8 +150,8 @@
     "foglalt_helyek": 104,
     "latitude": 47.421543,
     "longitude": 19.067772,
-    "meres_ideje": "2026-12-27T02:47:37+01:00",
-    "lekerdezes_ideje": "2026-12-27T02:21:47"
+    "meres_ideje": "2026-12-27T03:08:10+01:00",
+    "lekerdezes_ideje": "2026-12-27T08:59:43"
   },
   {
     "id": "P221",
@@ -161,8 +161,8 @@
     "foglalt_helyek": 55,
     "latitude": 47.520844,
     "longitude": 19.219007,
-    "meres_ideje": "2026-12-27T02:49:31+01:00",
-    "lekerdezes_ideje": "2026-12-27T02:21:47"
+    "meres_ideje": "2026-12-27T02:59:38+01:00",
+    "lekerdezes_ideje": "2026-12-27T08:59:43"
   },
   {
     "id": "P251",
@@ -172,7 +172,7 @@
     "foglalt_helyek": 194,
     "latitude": 47.509594,
     "longitude": 19.083073,
-    "meres_ideje": "2026-12-27T02:56:24+01:00",
-    "lekerdezes_ideje": "2026-12-27T02:21:47"
+    "meres_ideje": "2026-12-27T03:06:24+01:00",
+    "lekerdezes_ideje": "2026-12-27T08:59:43"
   }
 ]
