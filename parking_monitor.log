@@ -46942,3 +46942,11 @@
 2026-12-27 08:59:43,304  INFO      JSON mentve: parking_data.json (16 rekord)
 2026-12-27 08:59:47,601  INFO      Változás – Margitsziget északi fizető parkoló [P171]: +1 (volt: 250, most: 251)
 2026-12-27 08:59:50,986  INFO      Excel frissítve: parking_log.xlsx (31354 sor)
+2026-12-27 15:53:03,160  INFO      NAP Hub P+R parkoló monitor indul. [EGYSZERI MÓD]
+2026-12-27 15:53:03,161  INFO      Statikus feed : https://napphub.kozut.hu/hub-web//datex2/2_3/a0db40f1-6bc2-4059-853a-64eb91a45e9c/getDatex2Data
+2026-12-27 15:53:03,161  INFO      Dinamikus feed: https://napphub.kozut.hu/hub-web//datex2/2_3/7b21743f-fd9f-43d1-9b5e-77e3eb714c06/getDatex2Data
+2026-12-27 15:53:03,161  INFO      === Lekérdezés indul ===
+2026-12-27 15:53:06,684  INFO      Statikus adatok: 15 parkoló beolvasva.
+2026-12-27 15:53:09,327  INFO      Dinamikus adatok: 15 parkoló beolvasva.
+2026-12-27 15:53:09,327  INFO      JSON mentve: parking_data.json (16 rekord)
+2026-12-27 15:53:21,828  INFO      Excel frissítve: parking_log.xlsx (31370 sor)
