@@ -47235,3 +47235,25 @@
 2027-01-01 18:13:45,954  INFO      Dinamikus adatok: 15 parkoló beolvasva.
 2027-01-01 18:13:45,955  INFO      JSON mentve: parking_data.json (15 rekord)
 2027-01-01 18:13:56,704  INFO      Excel frissítve: parking_log.xlsx (31560 sor)
+2027-01-01 23:34:00,882  INFO      NAP Hub P+R parkoló monitor indul. [EGYSZERI MÓD]
+2027-01-01 23:34:00,882  INFO      Statikus feed : https://napphub.kozut.hu/hub-web//datex2/2_3/a0db40f1-6bc2-4059-853a-64eb91a45e9c/getDatex2Data
+2027-01-01 23:34:00,882  INFO      Dinamikus feed: https://napphub.kozut.hu/hub-web//datex2/2_3/7b21743f-fd9f-43d1-9b5e-77e3eb714c06/getDatex2Data
+2027-01-01 23:34:00,882  INFO      === Lekérdezés indul ===
+2027-01-01 23:34:12,648  INFO      Statikus adatok: 16 parkoló beolvasva.
+2027-01-01 23:34:13,269  INFO      Dinamikus adatok: 15 parkoló beolvasva.
+2027-01-01 23:34:13,269  INFO      JSON mentve: parking_data.json (16 rekord)
+2027-01-01 23:34:17,303  INFO      Változás – Újpest P+R parkoló [P031]: +6 (volt: 88, most: 94)
+2027-01-01 23:34:17,592  INFO      Változás – Kőbánya-Kispest P+R parkoló [P051]: +19 (volt: 172, most: 191)
+2027-01-01 23:34:17,880  INFO      Változás – KÖKI Terminál P+R parkolóház [P061]: +7 (volt: 272, most: 279)
+2027-01-01 23:34:18,180  INFO      Változás – Rákóczi tér mélygarázs [P071]: +3 (volt: 41, most: 44)
+2027-01-01 23:34:18,488  INFO      Változás – Etele P1 P+R parkoló [P101]: +19 (volt: 195, most: 214)
+2027-01-01 23:34:18,794  INFO      Változás – Etele P2 P+R parkoló [P111]: +13 (volt: 189, most: 202)
+2027-01-01 23:34:19,085  INFO      Változás – Őrmező P1 P+R parkoló [P121]: +40 (volt: 373, most: 413)
+2027-01-01 23:34:19,372  INFO      Változás – Őrmező P2 P+R parkoló [P131]: +35 (volt: 410, most: 445)
+2027-01-01 23:34:19,658  INFO      Változás – Pillangó utca (Albertirsai út) [P141]: +8 (volt: 62, most: 70)
+2027-01-01 23:34:19,956  INFO      Változás – Pillangó utca (Metró bejárat) [P151]: +6 (volt: 27, most: 33)
+2027-01-01 23:34:20,237  INFO      Változás – Margitsziget északi fizető parkoló [P171]: +174 (volt: 103, most: 277)
+2027-01-01 23:34:20,513  INFO      Változás – Örs vezér tere [P191]: +29 (volt: 208, most: 237)
+2027-01-01 23:34:21,337  INFO      Változás – Cinkota P+R parkoló (Ostoros út) [P221]: +3 (volt: 102, most: 105)
+2027-01-01 23:34:21,635  INFO      Változás – Múzeum Mélygarázs [P251]: +59 (volt: 438, most: 497)
+2027-01-01 23:34:25,942  INFO      Excel frissítve: parking_log.xlsx (31576 sor)
